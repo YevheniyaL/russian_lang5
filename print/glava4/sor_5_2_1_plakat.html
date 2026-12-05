@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Русский · СОР 1 за 2 четверть · плакат</title>
+<link rel="icon" href="data:image/svg+xml,<svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22><text%20y=%22.9em%22%20font-size=%2290%22>✒️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=PT+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #fbf8f0; --paper-raised: #ffffff; --ink: #23342f; --ink-soft: #56655f;
+    --accent: #16866f; --accent-deep: #0d5c4c; --accent-soft: #d7f0e9; --accent-soft2: #eef8f5;
+    --amber: #c9860f; --amber-deep: #8a5c07; --amber-soft: #fbe9c8; --line: #cfe3dc;
+    --red: #c0463b;
+    --c1: #2f6fb3; --c1-soft: #e2edf8; --c2: #16866f; --c2-soft: #dcf2ec; --c3: #9a4fb0; --c3-soft: #f1e4f5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #142320; --paper-raised: #1b2f2a; --ink: #eaf3ef; --ink-soft: #a9c2ba;
+      --accent: #4fcbb0; --accent-deep: #7fe0c9; --accent-soft: #22423a; --accent-soft2: #1c3630;
+      --amber: #e8b34d; --amber-deep: #f0c777; --amber-soft: #3a2f16; --line: #2c4a42;
+      --red: #f08a7e;
+      --c1: #7fb2e8; --c1-soft: #1d2e42; --c2: #4fcbb0; --c2-soft: #1c3630; --c3: #d29be3; --c3-soft: #33223a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { background: var(--paper); color: var(--ink); font-family: 'PT Sans', Arial, sans-serif; font-size: 13px; line-height: 1.4; padding: 24px 14px 40px; }
+  .poster { max-width: 800px; margin: 0 auto; }
+  h1, h2, h3 { font-family: 'Nunito', 'Arial Rounded MT Bold', sans-serif; text-wrap: balance; }
+  .kicker { font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); text-align: center; margin: 0 0 2px; }
+  h1 { font-weight: 900; font-size: 25px; text-align: center; margin: 0 0 6px; line-height: 1.1; }
+
+  .teacher { border: 2px solid var(--red); border-radius: 10px; padding: 5px 11px; margin: 0 0 9px; background: var(--paper-raised); font-size: 11.5px; }
+  .teacher b.t { color: var(--red); font-family: 'Nunito', sans-serif; font-weight: 900; }
+  .teacher .code { font-family: 'Nunito', sans-serif; font-weight: 800; color: var(--ink-soft); }
+  .teacher ul { margin: 2px 0 0; padding-left: 16px; columns: 2; column-gap: 18px; }
+  .teacher li { break-inside: avoid; margin: 0 0 1px; }
+
+  h2 { font-weight: 900; font-size: 15px; margin: 0 0 5px; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  h2 small { font-family: 'PT Sans', sans-serif; font-weight: 400; font-size: 11px; color: var(--ink-soft); }
+  .zone { border-radius: 12px; padding: 7px 9px 8px; margin: 0 0 9px; }
+  .z1 { background: var(--c1-soft); } .z1 h2 { color: var(--c1); }
+  .z2 { background: var(--c2-soft); } .z2 h2 { color: var(--c2); }
+  .z3 { background: var(--c3-soft); } .z3 h2 { color: var(--c3); }
+
+  .grid { display: grid; gap: 6px; }
+  .g2 { grid-template-columns: 1fr 1fr; }
+  .g3 { grid-template-columns: repeat(3, 1fr); }
+  .card { background: var(--paper-raised); border-radius: 9px; padding: 5px 8px 6px; break-inside: avoid; page-break-inside: avoid; position: relative; }
+  .card h3 { margin: 0 0 2px; font-size: 14px; font-weight: 900; padding-right: 64px; }
+  .z1 .card h3 { color: var(--c1); } .z2 .card h3 { color: var(--c2); } .z3 .card h3 { color: var(--c3); }
+  .mark { position: absolute; top: 5px; right: 7px; font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 9.5px; color: var(--ink-soft); background: var(--accent-soft2); border-radius: 5px; padding: 0 4px; }
+  .card p { margin: 0 0 2px; }
+  .ex { font-style: italic; }
+  .ex b { font-style: normal; }
+  .tip { font-size: 11px; color: var(--ink-soft); margin-top: 2px; }
+  .tip b { color: var(--accent-deep); }
+  .trap { font-size: 11px; background: var(--amber-soft); border-left: 3px solid var(--amber); border-radius: 0 6px 6px 0; padding: 2px 6px; margin-top: 3px; }
+  .trap b { color: var(--amber-deep); }
+
+  table { border-collapse: collapse; width: 100%; font-size: 11.5px; margin-top: 3px; }
+  th, td { border: 1px solid var(--line); padding: 2px 5px; text-align: left; vertical-align: top; }
+  th { background: var(--c1-soft); color: var(--c1); font-family: 'Nunito', sans-serif; font-weight: 900; }
+
+  .suf { font-family: 'Nunito', sans-serif; font-weight: 800; color: var(--c2); }
+  .ways { margin: 2px 0 0; padding-left: 16px; font-size: 11.5px; }
+  .ways li { margin: 0; }
+  footer { text-align: center; font-size: 10.5px; color: var(--ink-soft); margin-top: 4px; }
+
+  @media (max-width: 640px) { .g2, .g3 { grid-template-columns: 1fr; } .teacher ul { columns: 1; } }
+
+  @media print {
+    @page { size: A4; margin: 10mm; }
+    body { background: #fff !important; padding: 0 !important; }
+    * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; color-adjust: exact !important; }
+    .poster, .page { zoom: 0.93; box-shadow: none !important; }
+    .poster *, .page * { box-shadow: none !important; }
+  }
+</style>
+</head>
+<body>
+<div class="poster">
+  <p class="kicker">Русский язык · 2 четверть · СОР 1 · главы III–IV, §12–21</p>
+  <h1>Слово в тексте: значения и выразительность</h1>
+
+  <div class="teacher">
+    <b class="t">Что проверяют на СОР</b>
+    <ul>
+      <li><span class="code">5.1.4.1</span> прогнозировать содержание по отрывкам текста</li>
+      <li><span class="code">5.2.3.1</span> понимать, зачем автор употребил в тексте прямое/переносное значение, синонимы, антонимы, омонимы, многозначные слова</li>
+      <li><span class="code">5.3.3.1</span> представлять информацию в виде рисунков</li>
+      <li><span class="code">5.4.2.1</span> самому использовать всё это + заимствованные и эмоционально окрашенные слова, гиперболу, эпитет, сравнение</li>
+    </ul>
+  </div>
+
+  <div class="zone z1">
+    <h2>① Как слова связаны по значению <small>глава III</small></h2>
+    <div class="grid g3">
+      <div class="card"><span class="mark">§13 · стр. 105</span>
+        <h3>Многозначное слово</h3>
+        <p>📖 Имеет <b>несколько</b> лексических значений; называет разные предметы, в чём-то похожие.</p>
+        <p class="ex">хвост птицы · хвост самолёта · хвост кометы</p>
+        <p class="tip">📖 Однозначное — одно значение: <i>планета, холодильник</i>.</p>
+      </div>
+      <div class="card"><span class="mark">§14 · стр. 113</span>
+        <h3>Прямое и переносное</h3>
+        <p>📖 <b>Прямое</b> — основное значение. <b>Переносное</b> — название перенесли на другой предмет, потому что они <b>похожи</b>.</p>
+        <p class="ex"><b>золотое</b> кольцо → <b>золотая</b> осень (по цвету)</p>
+        <p class="tip">✏️ <b>Проверка:</b> спроси «на что похоже?». Есть сходство — значение переносное.</p>
+      </div>
+      <div class="card"><span class="mark">§15 · стр. 118</span>
+        <h3>Омонимы</h3>
+        <p>📖 Слова, <b>одинаковые</b> по звучанию и написанию, но <b>разные</b> по значению.</p>
+        <p class="ex">язык¹ — орган во рту · язык² — средство общения</p>
+        <p class="tip">✏️ Это два разных слова, поэтому в словаре номера ¹ и ².</p>
+      </div>
+      <div class="card"><span class="mark">§13 · стр. 104</span>
+        <h3>Синонимы</h3>
+        <p>📖 Слова одной части речи с <b>близкими</b> значениями. Различаются оттенком или стилем.</p>
+        <p class="ex">друг — приятель · глаза (нейтр.) — очи (книжн.)</p>
+      </div>
+      <div class="card"><span class="mark">§12 · стр. 98</span>
+        <h3>Антонимы</h3>
+        <p>📖 Слова одной части речи с <b>противоположными</b> значениями.</p>
+        <p class="ex">далеко — близко · свет — тьма · войти — выйти</p>
+        <div class="trap"><b>Ловушка 📖 (упр. 235А):</b> <i>дружба — дружить</i> — разные части речи, поэтому не синонимы.</div>
+      </div>
+      <div class="card"><span class="mark">§12–13 · стр. 98, 104</span>
+        <h3>У каждого значения — свои</h3>
+        <p>📖 Каждое значение многозначного слова имеет свои синонимы и антонимы:</p>
+        <p class="ex">хмурый <b>человек</b> — грустный / весёлый<br>хмурый <b>день</b> — ненастный / ясный</p>
+      </div>
+    </div>
+    <table>
+      <tr><th style="width:24%">📖 стр. 120</th><th>Омонимы</th><th>Многозначное слово</th></tr>
+      <tr><td><b>Сколько слов</b></td><td>разные слова</td><td>одно слово</td></tr>
+      <tr><td><b>Связь значений</b></td><td>ничего общего, никакой связи</td><td>значения связаны, есть общее</td></tr>
+      <tr><td><b>Пример</b></td><td><i>лук¹</i> — растение · <i>лук²</i> — оружие</td><td><i>игла</i> швейная · ежа · ёлки — общее: «острый, колется»</td></tr>
+    </table>
+  </div>
+
+  <div class="zone z2">
+    <h2>② Откуда слово и с каким чувством <small>§19–20</small></h2>
+    <div class="grid g2">
+      <div class="card"><span class="mark">§19 · стр. 143</span>
+        <h3>Заимствованные слова</h3>
+        <p>📖 Пришли в русский язык из других языков: <i>квадрат</i> (лат.), <i>океан</i> (греч.), <i>компьютер</i> (англ.), <i>массаж</i> (франц.), <i>деньги, тенге</i> (тюрк.).</p>
+        <p>📖 Зачем: назвать новый предмет (<i>телефон, файл</i>), то, чего нет в русской культуре (<i>юрта, дастархан</i>), или как синоним (<i>шоу — представление</i>).</p>
+      </div>
+      <div class="card"><span class="mark">§20 · стр. 155</span>
+        <h3>Эмоционально окрашенные слова</h3>
+        <p>📖 Выражают <b>отношение говорящего</b> к предмету, признаку, действию. Суффиксы:
+          <span class="suf">-к-, -ек-, -ик-, -онок-, -ёнок-, -онк-, -ищ-, -ущ-, -еньк-, -оньк-</span></p>
+        <p class="ex">сыночек, домик, доченька, книжонка, чудище, большущий, тяжёленький</p>
+        <p class="tip">✏️ <b>Отношение бывает разное:</b> ласка (<i>доченька</i>), пренебрежение (<i>книжонка</i>), «очень-очень» (<i>большущий</i>).</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="zone z3">
+    <h2>③ Изобразительные средства <small>§20–21</small></h2>
+    <div class="grid g3">
+      <div class="card"><span class="mark">§20 · стр. 153</span>
+        <h3>Эпитет</h3>
+        <p>📖 <b>Образное</b>, поэтическое определение. Подчёркивает особенный признак и выражает отношение. Чаще прилагательное, бывает существительное.</p>
+        <p class="ex"><b>лучистые</b> глаза · <b>чудо</b>-мастер</p>
+        <p class="tip">📖 Постоянные эпитеты в фольклоре: <i>добрый молодец, красна девица</i>.</p>
+      </div>
+      <div class="card"><span class="mark">§20 · стр. 151</span>
+        <h3>Гипербола</h3>
+        <p>📖 Приём <b>намеренного преувеличения</b>, чтобы подчеркнуть смысл сказанного.</p>
+        <p class="ex">ручьи слёз · быстрый, как молния · не виделись сто лет</p>
+        <div class="trap"><b>Ловушка ✏️:</b> «народу было много» — не гипербола. Гипербола — то, чего на самом деле быть не может: <i>народу тысяча тысяч</i>.</div>
+      </div>
+      <div class="card"><span class="mark">§20 · стр. 157</span>
+        <h3>Сравнение</h3>
+        <p>📖 Предмет <b>сопоставляют</b> с другим, чтобы описать полно и образно. Выражается:</p>
+        <ol class="ways">
+          <li>оборотом с <i>как, будто, словно, точно</i></li>
+          <li>сущ. в Т. п.: <i>белой чайкой полетел</i></li>
+          <li>сравн. степенью: <i>дороже золота</i></li>
+          <li>словами <i>похожий, подобный, напоминать</i></li>
+        </ol>
+        <p class="tip">📖 §21, стр. 163: оборот с <i>будто, словно, точно</i> — всегда в запятых.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>Учебник «Русский язык», 5 кл., часть 1 (Сабитова, Скляренко), §12–21, стр. 96–164 · 📖 — из учебника · ✏️ — подсказки не из учебника</footer>
+</div>
+</body>
+</html>

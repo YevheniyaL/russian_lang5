@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Русский · СОР 1 за 2 четверть · подготовка</title>
+<link rel="icon" href="data:image/svg+xml,<svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22><text%20y=%22.9em%22%20font-size=%2290%22>✒️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=PT+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #fbf8f0; --paper-raised: #ffffff; --ink: #23342f; --ink-soft: #56655f;
+    --accent: #16866f; --accent-deep: #0d5c4c; --accent-soft: #d7f0e9; --accent-soft2: #eef8f5;
+    --amber: #c9860f; --amber-deep: #8a5c07; --amber-soft: #fbe9c8; --line: #cfe3dc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #142320; --paper-raised: #1b2f2a; --ink: #eaf3ef; --ink-soft: #a9c2ba;
+      --accent: #4fcbb0; --accent-deep: #7fe0c9; --accent-soft: #22423a; --accent-soft2: #1c3630;
+      --amber: #e8b34d; --amber-deep: #f0c777; --amber-soft: #3a2f16; --line: #2c4a42;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { background: var(--paper); color: var(--ink); font-family: 'PT Sans', Arial, sans-serif; font-size: 13.5px; line-height: 1.5; padding: 26px 16px 44px; }
+  .page { max-width: 790px; margin: 0 auto; }
+  h1, h2 { font-family: 'Nunito', 'Arial Rounded MT Bold', sans-serif; text-wrap: balance; }
+  .kicker { font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); text-align: center; margin: 0 0 2px; }
+  h1 { font-weight: 900; font-size: 25px; text-align: center; margin: 0 0 2px; line-height: 1.1; }
+  .subtitle { text-align: center; color: var(--ink-soft); font-size: 12px; margin: 0 0 7px; }
+  .namebar { display: flex; justify-content: space-between; font-size: 12px; color: var(--ink-soft); border-bottom: 1px solid var(--line); padding-bottom: 4px; margin: 0 0 10px; }
+
+  section { margin: 0 0 12px; }
+  h2 { font-weight: 800; font-size: 15px; color: var(--accent-deep); margin: 0 0 4px; display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; break-after: avoid; page-break-after: avoid; }
+  h2 .n { flex: none; width: 21px; height: 21px; border-radius: 50%; background: var(--accent); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; align-self: center; }
+  h2 small { font-family: 'PT Sans', sans-serif; font-weight: 400; font-size: 11px; color: var(--ink-soft); }
+  .body { padding-left: 28px; }
+  p { margin: 0 0 4px; }
+  .task { font-size: 12.5px; color: var(--ink-soft); }
+  .line { display: block; border-bottom: 1.3px solid var(--line); height: 1.85em; }
+  .w { display: inline-block; width: 9em; border-bottom: 1.3px solid var(--ink); }
+  .w.s { width: 5em; }
+  .frag { background: var(--paper-raised); border: 1px solid var(--line); border-radius: 8px; padding: 5px 10px; margin: 0 0 4px; font-style: italic; break-inside: avoid; }
+  .text { background: var(--paper-raised); border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; margin: 0 0 5px; font-size: 14px; line-height: 1.6; break-inside: avoid; }
+  .text h3 { font-family: 'Nunito', sans-serif; font-weight: 900; text-align: center; margin: 0 0 3px; font-size: 15px; }
+  .text sup { color: var(--ink-soft); font-size: 10px; margin-right: 1px; }
+  .fold { border: 0; border-top: 2px dashed var(--amber); margin: 8px 0 3px; }
+  .foldnote { font-size: 11.5px; color: var(--amber-deep); text-align: center; margin: 0 0 6px; }
+  .hint { background: var(--accent-soft2); border-left: 3px solid var(--accent); border-radius: 0 7px 7px 0; padding: 3px 9px; font-size: 12px; margin: 3px 0 5px; break-inside: avoid; }
+  .hint b { color: var(--accent-deep); font-family: 'Nunito', sans-serif; }
+
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; background: var(--paper-raised); }
+  tr { break-inside: avoid; }
+  th, td { border: 1px solid var(--line); padding: 3px 7px; text-align: left; vertical-align: top; }
+  th { background: var(--accent-soft); color: var(--accent-deep); font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 12px; }
+  td.fill { height: 2.1em; }
+
+  .film { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border: 3px solid var(--ink); border-radius: 4px; background: var(--ink); padding: 9px 0; break-inside: avoid;
+    background-image: radial-gradient(circle, var(--paper-raised) 2.2px, transparent 2.6px), radial-gradient(circle, var(--paper-raised) 2.2px, transparent 2.6px);
+    background-size: 14px 9px, 14px 9px; background-position: 4px 0, 4px 100%; background-repeat: repeat-x; }
+  .frame { background: var(--paper-raised); margin: 0 3px; height: 130px; position: relative; }
+  .frame span { position: absolute; top: 2px; left: 5px; font-size: 10.5px; color: var(--ink-soft); font-family: 'Nunito', sans-serif; font-weight: 800; }
+  .caps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 3px; }
+  .caps .line { height: 1.7em; }
+
+  .pairs { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 16px; font-size: 13.5px; }
+  .chips { line-height: 2; }
+  .chips span { display: inline-block; border: 1px solid var(--line); border-radius: 6px; padding: 0 7px; margin: 0 4px 3px 0; background: var(--paper-raised); }
+  .cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .cols2 .box { border: 1px solid var(--line); border-radius: 8px; padding: 3px 9px; background: var(--paper-raised); }
+  .cols2 .box b { font-family: 'Nunito', sans-serif; color: var(--accent-deep); }
+  .check { columns: 2; column-gap: 18px; margin: 0; padding-left: 0; list-style: none; font-size: 12.5px; }
+  .check li::before { content: "☐ "; }
+
+  .ans h1 { font-size: 20px; margin-bottom: 1px; }
+  .ans .subtitle { font-size: 11px; margin-bottom: 5px; }
+  .ans .kicker { font-size: 10px; }
+  .ans h2 { font-size: 12.5px; margin: 0 0 1px; gap: 6px; }
+  .ans h2 .n { width: 17px; height: 17px; font-size: 10.5px; }
+  .ans .body { font-size: 11.3px; line-height: 1.42; padding-left: 23px; }
+  .ans .body p { margin: 0 0 2px; }
+  .ans section { margin: 0 0 5px; }
+  .ansbar { background: var(--amber-soft); border-left: 3px solid var(--amber); border-radius: 0 7px 7px 0; padding: 2px 8px; margin: 2px 0 3px; }
+  footer { text-align: center; font-size: 10.5px; color: var(--ink-soft); margin-top: 8px; }
+
+  @media (max-width: 620px) { .body { padding-left: 0; } .pairs, .cols2 { grid-template-columns: 1fr; } .check { columns: 1; } }
+  @media print {
+    @page { size: A4; margin: 10mm; }
+    body { background: #fff !important; padding: 0 !important; }
+    * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; color-adjust: exact !important; }
+    .page { zoom: 0.9; box-shadow: none !important; }
+    .cont { break-before: page; page-break-before: always; }
+    .page * { box-shadow: none !important; }
+    section { break-inside: avoid; page-break-inside: avoid; }
+    .ans { break-before: page; page-break-before: always; }
+    .ans section { break-inside: auto; page-break-inside: auto; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <p class="kicker">Русский язык · 2 четверть · СОР 1 · §12–21</p>
+  <h1>Подготовка к СОР 1</h1>
+  <p class="subtitle">Задания на все четыре цели. Перед началом повтори плакат и лист «Как выполнять задания». ✏️ Все тексты и примеры на листе придуманы для тренировки, их нет в учебнике.</p>
+  <div class="namebar"><span>Дата: ____________</span><span>Время: ______ мин</span><span>Ошибок: ______</span></div>
+
+  <section>
+    <h2><span class="n">1</span>Угадай по отрывку <small>5.1.4.1 · как в упр. 292А, стр. 155</small></h2>
+    <div class="body">
+      <p class="task">Прочитай три отрывка из разных текстов. О ком будет каждый текст? Какие слова тебе подсказали?</p>
+      <p class="frag">А. Он надевает белый халат, моет руки и тихо спрашивает: «Покажи, где болит».</p>
+      <p class="frag">Б. Каждое утро она открывает журнал, здоровается с ребятами, и на доске появляются первые слова урока.</p>
+      <p class="frag">В. Ночью, когда город спит, его оранжевая машина медленно едет по пустым улицам, и к утру тротуары блестят.</p>
+      <table>
+        <tr><th style="width:9%"></th><th style="width:33%">О ком текст?</th><th>Слова-подсказки</th></tr>
+        <tr><td><b>А</b></td><td class="fill"></td><td></td></tr>
+        <tr><td><b>Б</b></td><td class="fill"></td><td></td></tr>
+        <tr><td><b>В</b></td><td class="fill"></td><td></td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">2</span>Предскажи, о чём текст <small>5.1.4.1 · как в упр. 283А, стр. 150</small></h2>
+    <div class="body">
+      <p class="task"><b>А.</b> Прочитай только заголовок: <b>«Хлебный волшебник»</b>. О чём, по-твоему, будет текст? Почему?</p>
+      <span class="line"></span>
+      <p class="task" style="margin-top:4px"><b>Б.</b> Прочитай начало текста (предложения 1–4). Что изменилось в твоём прогнозе? Что будет дальше?</p>
+      <div class="text">
+        <h3>Хлебный волшебник</h3>
+        <sup>1</sup>Мой дядя Асан — пекарь. <sup>2</sup>Он встаёт раньше солнца, когда весь город ещё спит. <sup>3</sup>В маленьком домике-пекарне уже гудит печь, а дядя замешивает тесто. <sup>4</sup>Руки у него сильные, но ласковые: он мнёт тесто так бережно, будто баюкает младенца.
+      </div>
+      <span class="line"></span><span class="line"></span>
+    </div>
+  </section>
+
+  <section class="cont">
+    <p class="foldnote">↻ Переверни лист, только когда сделаешь задания 1 и 2 (А и Б).</p>
+    <h2><span class="n">2</span>Продолжение текста <small>прочитай и закончи задание 2</small></h2>
+    <div class="body">
+      <div class="text">
+        <sup>5</sup>Тесто под его ладонями оживает: дышит, растёт, пыхтит. <sup>6</sup>Через час из печи выходят румяные батоны и золотые лепёшки. <sup>7</sup>Запах тёпленького хлеба летит по всей улице, и к дверям выстраивается очередь в километр.<br>
+        <sup>8</sup>— Хлеб нельзя печь сердитым, — говорит дядя. — Злой пекарь — чёрствый хлеб, добрый пекарь — мягкий.<br>
+        <sup>9</sup>Вечером он снимает фартук и устало улыбается. <sup>10</sup>Работа у него тяжёлая, но радостная. <sup>11</sup>Мне кажется, что дядя Асан не просто пекарь, а настоящий волшебник: из муки и воды он делает праздник.
+      </div>
+      <p class="task"><b>В.</b> Подтвердились ли твои предположения? Что оказалось на самом деле?</p>
+      <span class="line"></span><span class="line"></span>
+      <p class="task" style="margin-top:4px"><b>Г.</b> Тема текста и основная мысль (одним предложением):</p>
+      <span class="line"></span><span class="line"></span>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">3</span>Найди в тексте и объясни, зачем автор это употребил <small>5.2.3.1 · 5.4.2.1</small></h2>
+    <div class="body">
+      <p class="task">Выпиши пример из текста «Хлебный волшебник» (укажи номер предложения) и ответь, зачем автор его использовал.</p>
+      <table>
+        <tr><th style="width:24%">Что найти</th><th style="width:30%">Пример (№ предл.)</th><th>Зачем автору?</th></tr>
+        <tr><td>эпитет</td><td class="fill"></td><td></td></tr>
+        <tr><td>гипербола</td><td class="fill"></td><td></td></tr>
+        <tr><td>сравнение</td><td class="fill"></td><td></td></tr>
+        <tr><td>слово в переносном значении</td><td class="fill"></td><td></td></tr>
+        <tr><td>синонимы</td><td class="fill"></td><td></td></tr>
+        <tr><td>антонимы (две пары)</td><td class="fill"></td><td></td></tr>
+        <tr><td>эмоционально окрашенное слово</td><td class="fill"></td><td></td></tr>
+        <tr><td>заимствованное слово</td><td class="fill"></td><td></td></tr>
+        <tr><td>однородные члены</td><td class="fill"></td><td></td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">4</span>Нарисуй текст на киноплёнке <small>5.3.3.1 · как в упр. 299, стр. 159</small></h2>
+    <div class="body">
+      <p class="task">Нарисуй четыре кадра — день дяди Асана по порядку. Под каждым кадром напиши подпись словами из текста.</p>
+      <div class="film">
+        <div class="frame"><span>1</span></div><div class="frame"><span>2</span></div><div class="frame"><span>3</span></div><div class="frame"><span>4</span></div>
+      </div>
+      <div class="caps"><span class="line"></span><span class="line"></span><span class="line"></span><span class="line"></span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">5</span>Омонимы или многозначное слово? <small>5.2.3.1 · §15, стр. 120</small></h2>
+    <div class="body">
+      <p class="task">Напиши после каждой пары: <b>О</b> — омонимы, <b>М</b> — многозначное слово.</p>
+      <div class="pairs">
+        <p>1) длинная <b>коса</b> у девочки — острая <b>коса</b> косаря <span class="w s"></span></p>
+        <p>2) <b>нос</b> человека — <b>нос</b> лодки <span class="w s"></span></p>
+        <p>3) пушистая <b>норка</b> (зверёк) — мышиная <b>норка</b> <span class="w s"></span></p>
+        <p>4) <b>ножка</b> стула — <b>ножка</b> ребёнка <span class="w s"></span></p>
+      </div>
+      <p class="task">Докажи ответ к паре 2 по схеме учебника: «Слово … многозначное, так как …».</p>
+      <span class="line"></span><span class="line"></span>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">6</span>Прямое или переносное? <small>5.2.3.1 · §14, как в упр. 205, стр. 113</small></h2>
+    <div class="body">
+      <p class="task">Распредели словосочетания в два столбика.</p>
+      <p class="chips"><span>горячий суп</span><span>железный характер</span><span>ледяной взгляд</span><span>глубокий колодец</span><span>горячее сердце</span><span>железный гвоздь</span><span>глубокие знания</span><span>ледяная вода</span><span>чёрствый человек</span><span>чёрствый хлеб</span></p>
+      <div class="cols2">
+        <div class="box"><b>Прямое значение</b><span class="line"></span><span class="line"></span><span class="line"></span></div>
+        <div class="box"><b>Переносное значение</b><span class="line"></span><span class="line"></span><span class="line"></span></div>
+      </div>
+      <p class="task" style="margin-top:4px">Почему <i>взгляд</i> можно назвать <i>ледяным</i>? В чём сходство?</p>
+      <span class="line"></span>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">7</span>У каждого значения — свои синонимы и антонимы <small>§12–13, стр. 98, 104</small></h2>
+    <div class="body">
+      <table>
+        <tr><th style="width:30%">Словосочетание</th><th style="width:35%">Синоним к слову «свежий»</th><th>Антоним к слову «свежий»</th></tr>
+        <tr><td>свежий хлеб</td><td class="fill"></td><td></td></tr>
+        <tr><td>свежий ветер</td><td class="fill"></td><td></td></tr>
+        <tr><td>свежая газета</td><td class="fill"></td><td></td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">8</span>Сделай предложение образным <small>5.4.2.1 · как в упр. 284А, 289, стр. 151–154</small></h2>
+    <div class="body">
+      <p>а) Добавь <b>эпитет</b>: У бабушки <span class="w"></span> руки.</p>
+      <p>б) Замени на <b>гиперболу</b>: Я ждал тебя очень долго. → <span class="w" style="width:16em"></span></p>
+      <p>в) Добавь <b>сравнение</b>: Снег во дворе белый, <span class="w" style="width:14em"></span></p>
+      <p>г) Замени на <b>эмоционально окрашенное слово</b>: Во дворе стоит маленький дом. → <span class="w"></span></p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">9</span>Пишу сам: «Мастер своего дела» <small>5.4.2.1 · как в упр. 299, стр. 159</small></h2>
+    <div class="body">
+      <p class="task">Напиши 6–7 предложений о человеке, который хорошо делает свою работу (мама, папа, бабушка, тренер, повар…). Над каждым приёмом надпиши сокращение: <b>эп., гип., ср., эм., син., ант., пер., заим.</b></p>
+      <ul class="check">
+        <li>эпитет</li><li>гипербола</li><li>сравнение (запятые!)</li><li>эмоционально окрашенное слово</li>
+        <li>пара синонимов</li><li>пара антонимов</li><li>слово в переносном значении</li><li>заимствованное слово</li>
+      </ul>
+      <span class="line"></span><span class="line"></span><span class="line"></span><span class="line"></span><span class="line"></span><span class="line"></span><span class="line"></span><span class="line"></span>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">★</span>Мои ошибки <small>заполни после проверки</small></h2>
+    <div class="body">
+      <table>
+        <tr><th style="width:22%">Задание</th><th style="width:38%">Что было не так</th><th>Что повторить (плакат, блок)</th></tr>
+        <tr><td class="fill"></td><td></td><td></td></tr>
+        <tr><td class="fill"></td><td></td><td></td></tr>
+        <tr><td class="fill"></td><td></td><td></td></tr>
+      </table>
+    </div>
+  </section>
+
+  <footer>✏️ Подготовка к СОР 1 за 2 четверть · главы III–IV, учебник «Русский язык», 5 кл., часть 1, §12–21, стр. 96–164</footer>
+
+  <div class="ans">
+    <p class="kicker">Русский язык · СОР 1 за 2 четверть</p>
+    <h1>Ответы и критерии проверки</h1>
+    <p class="subtitle">Страница для мамы</p>
+
+    <section>
+      <h2><span class="n">1</span>Угадай по отрывку</h2>
+      <div class="body">
+        <p>А — <b>врач</b> (халат, где болит) · Б — <b>учитель</b> (журнал, доска, урок) · В — <b>дворник / уборщик улиц</b> (ночью, машина, тротуары блестят).</p>
+        <p class="ansbar">Засчитывайте любой разумный ответ, если названы слова-подсказки. Без подсказок — полбалла: цель проверяет именно доказательство.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="n">2</span>Прогноз по заголовку и началу</h2>
+      <div class="body">
+        <p><b>А</b> — любое предположение с «потому что» (о пекаре, о сказочном волшебнике, о хлебе). <b>Б</b> — должно появиться: «о пекаре, дяде Асане», «как он печёт хлеб». <b>В</b> — честное сравнение: что совпало, что нет («волшебник» оказался не сказочным, а пекарем).</p>
+        <p><b>Тема:</b> работа пекаря (дяди Асана). <b>Основная мысль:</b> хороший хлеб получается у доброго человека, который любит своё дело; такой мастер похож на волшебника.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="n">3</span>Находки в тексте</h2>
+      <div class="body">
+        <p><b>Эпитет:</b> румяные батоны, золотые лепёшки (6), ласковые руки (4) — показать, какой хлеб красивый и аппетитный; отношение автора. · <b>Гипербола:</b> очередь в километр (7); можно и «встаёт раньше солнца» (2) — подчеркнуть, как все любят этот хлеб. · <b>Сравнение:</b> будто баюкает младенца (4) — показать, как бережно он обращается с тестом.</p>
+        <p><b>Переносное значение:</b> тесто оживает, дышит (5), запах летит (7), золотые (по цвету, 6), волшебник (11), гудит печь (3) — создать живой образ. · <b>Синонимы:</b> сердитым — злой (8) — не повторять одно слово. · <b>Антонимы:</b> злой — добрый, чёрствый — мягкий (8) — противопоставление выражает основную мысль: доброта делает хлеб вкусным.</p>
+        <p><b>Эмоц. окрашенное:</b> домике (3, суффикс -ик-), тёпленького (7, -еньк-) — ласковое, тёплое отношение. · <b>Заимствованное:</b> батон (из французского), фартук (из немецкого); засчитать и <i>километр</i>. · <b>Однородные члены:</b> дышит, растёт, пыхтит (5) — показать много действий подряд, тесто «как живое».</p>
+        <p class="ansbar">Главное — графа «зачем». Ответ «потому что это эпитет» не засчитывается: нужно сказать, что этот приём делает в тексте. Бонус для любопытных: <i>печь</i> (3) и <i>печь</i> (8) пишутся одинаково, но это разные части речи; ✏️ в учебнике такие пары не разбираются, на СОР их лучше не приводить.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="n">4</span>Рисунок</h2>
+      <div class="body">
+        <p>Порядок: ① встаёт рано, город спит / замешивает тесто → ② тесто растёт → ③ хлеб из печи, очередь → ④ вечер, снимает фартук, улыбается. ✓ 4 кадра по порядку · ✓ под каждым подпись словами из текста · ✓ по рисунку можно пересказать текст. Красоту не оценивать.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="n">5</span>Значения слов (задания 5–7)</h2>
+      <div class="body">
+        <p><b>5:</b> 1 — О · 2 — М · 3 — О · 4 — М. Доказательство: «Слово <i>нос</i> многозначное, так как у него два значения и в них есть общее: это то, что выступает впереди».</p>
+        <p><b>6:</b> прямое — горячий суп, глубокий колодец, железный гвоздь, ледяная вода, чёрствый хлеб; переносное — железный характер, ледяной взгляд, горячее сердце, глубокие знания, чёрствый человек. Взгляд «ледяной» — холодный и неприятный, как лёд.</p>
+        <p><b>7:</b> свежий хлеб — <i>мягкий</i> / <i>чёрствый</i> · свежий ветер — <i>прохладный</i> / <i>тёплый, душный</i> · свежая газета — <i>новая, сегодняшняя</i> / <i>старая, вчерашняя</i>.</p>
+        <p class="ansbar">Если в 6 «чёрствый хлеб» попал в переносные — ребёнок решает по слову, а не по паре. Спросите: «Хлеб правда бывает чёрствым?»</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="n">8</span>Образное предложение</h2>
+      <div class="body">
+        <p>а) добрые, тёплые, золотые, заботливые · б) Я ждал тебя сто лет / целую вечность · в) белый, как сахар / будто вата (запятая перед <i>как, будто</i>) · г) домик, домишко.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="n">9</span>Пишу сам — критерии</h2>
+      <div class="body">
+        <p>✓ 6–7 предложений по теме · ✓ все 8 приёмов, каждый надписан верно · ✓ синонимы и антонимы — одной части речи · ✓ гипербола — настоящее преувеличение, а не просто «много» · ✓ сравнительный оборот в запятых · ✓ текст связный, а не список слов.</p>
+        <p class="ansbar">Типичная потеря: эпитет и эмоционально окрашенное слово путают. Эпитет — образное определение (<i>золотые руки</i>), эмоциональное слово — суффикс (<i>ручки</i>).</p>
+      </div>
+    </section>
+  </div>
+</div>
+</body>
+</html>
